@@ -400,11 +400,11 @@
       <text x="52" y="156" fill="#F4F1EA" font-size="52" font-weight="500" letter-spacing="-1.2" class="sans">Youssif H. Shrief</text>
 
       <text x="54" y="198" fill="#A8A29E" font-size="18" font-weight="400" class="sans">QA &amp; Test Automation Engineer · Computer Engineer</text>
-      <text x="54" y="226" fill="#6E6A65" font-size="14.5" font-weight="400" class="sans">Designing UI, REST API, SQL, and performance verification suites.</text>
+      <text x="54" y="226" fill="#6E6A65" font-size="14.5" font-weight="400" class="sans">2 years shipping UI, REST API, mobile, and performance test suites.</text>
 
       <!-- Clean hairline telemetry footer -->
-      <line x1="54" y1="322" x2="540" y2="322" stroke="rgba(244,241,234,0.16)" stroke-width="1"/>
-      <text x="54" y="348" fill="#6E6A65" font-size="11.5" font-weight="400" letter-spacing="1.1" class="mono">40 AUTOMATED SPECS  ·  JAVA 17 &amp; PYTHON  ·  EGYPT</text>
+      <line x1="54" y1="322" x2="564" y2="322" stroke="rgba(244,241,234,0.16)" stroke-width="1"/>
+      <text x="54" y="348" fill="#6E6A65" font-size="11.5" font-weight="400" letter-spacing="1.0" class="mono">2 YRS EXPERIENCE  ·  500+ SPECS  ·  12+ SUITES  ·  EGYPT</text>
       <text x="1148" y="372" text-anchor="end" fill="#6E6A65" font-size="10.5" letter-spacing="1.1" class="mono">PLATE II · DARK FIELD</text>
     </g>
   </g>

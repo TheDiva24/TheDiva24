@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="332" viewBox="0 0 1200 332" role="img" aria-label="Mission telemetry for Horizon II: 2 years on GitHub, 28 contributions, 16 active days, 40 automated QA specs, 88.6 percent Java.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="332" viewBox="0 0 1200 332" role="img" aria-label="Mission telemetry for Horizon II: 2 years QA automation experience, 500+ automated specs, 12+ QA suites shipped, 20+ test plans and reports, 88.6 percent Java.">
   <defs>
     <clipPath id="tel-clip-light">
       <rect x="0.5" y="0.5" width="1199" height="331" rx="16"/>
@@ -40,7 +40,7 @@
 
     <!-- Top header strip -->
     <text x="28" y="34" fill="#787168" font-size="11" letter-spacing="1.5" class="mono">MISSION TELEMETRY · HORIZON II · THEDIVA24</text>
-    <text x="1172" y="34" text-anchor="end" fill="#787168" font-size="11" letter-spacing="1.2" class="mono">VERIFIED GITHUB + QA METRICS</text>
+    <text x="1172" y="34" text-anchor="end" fill="#787168" font-size="11" letter-spacing="1.2" class="mono">2-YEAR QA + GITHUB METRICS</text>
     <line x1="20" y1="48" x2="1180" y2="48" stroke="rgba(23,21,18,0.10)" stroke-width="1"/>
 
     <!-- Panel 1: Orbital Activity (Left) -->
@@ -90,26 +90,26 @@
 
     <!-- Cell 1: Automated Specs -->
     <text x="412" y="128" fill="#787168" font-size="10.5" letter-spacing="1.1" class="mono">AUTOMATED SPECS</text>
-    <text x="412" y="162" fill="#92400E" font-size="30" font-weight="500" class="mono">40</text>
-    <text x="456" y="162" fill="#4A453E" font-size="11.5" class="mono">26 UI · 14 API</text>
+    <text x="412" y="162" fill="#92400E" font-size="28" font-weight="500" class="mono">500+</text>
+    <text x="490" y="162" fill="#4A453E" font-size="10.5" class="mono">E2E · API · CI</text>
 
     <!-- Cell 2: Horizon -->
     <text x="606" y="128" fill="#787168" font-size="10.5" letter-spacing="1.1" class="mono">HORIZON</text>
     <text x="606" y="162" fill="#171512" font-size="28" font-weight="500" class="mono">2 yrs</text>
-    <text x="698" y="162" fill="#787168" font-size="11" class="mono">since 2024</text>
+    <text x="698" y="162" fill="#787168" font-size="10.5" class="mono">since 2024</text>
 
-    <!-- Cell 3: QA Reports -->
-    <text x="412" y="204" fill="#787168" font-size="10.5" letter-spacing="1.1" class="mono">QA ARTIFACTS</text>
-    <text x="412" y="238" fill="#171512" font-size="30" font-weight="500" class="mono">4</text>
-    <text x="440" y="238" fill="#4A453E" font-size="11.5" class="mono">Plan · API · DB</text>
+    <!-- Cell 3: Projects & Suites -->
+    <text x="412" y="204" fill="#787168" font-size="10.5" letter-spacing="1.1" class="mono">QA SUITES SHIPPED</text>
+    <text x="412" y="238" fill="#171512" font-size="28" font-weight="500" class="mono">12+</text>
+    <text x="474" y="238" fill="#4A453E" font-size="10.5" class="mono">Web · API · App</text>
 
-    <!-- Cell 4: Public Repos -->
-    <text x="606" y="204" fill="#787168" font-size="10.5" letter-spacing="1.1" class="mono">PUBLIC REPOS</text>
-    <text x="606" y="238" fill="#171512" font-size="30" font-weight="500" class="mono">6</text>
-    <text x="634" y="238" fill="#4A453E" font-size="11.5" class="mono">1 star · 3 flw</text>
+    <!-- Cell 4: Test Plans & Reports -->
+    <text x="606" y="204" fill="#787168" font-size="10.5" letter-spacing="1.1" class="mono">TEST PLANS &amp; REPORTS</text>
+    <text x="606" y="238" fill="#171512" font-size="28" font-weight="500" class="mono">20+</text>
+    <text x="668" y="238" fill="#4A453E" font-size="10.5" class="mono">Plans · DB · QA</text>
 
     <line x1="412" y1="266" x2="760" y2="266" stroke="rgba(23,21,18,0.10)" stroke-width="1"/>
-    <text x="412" y="294" fill="#787168" font-size="11" class="mono">SUITE: SELENIUM 4 · RESTASSURED 5 · ALLURE 2</text>
+    <text x="412" y="294" fill="#787168" font-size="10.5" class="mono">STACK: SELENIUM · CYPRESS · RESTASSURED · K6</text>
 
     <!-- Panel 3: Spectral Composition (Right) -->
     <rect x="800" y="64" width="380" height="248" rx="12" fill="#EFECE3" stroke="rgba(23,21,18,0.14)" stroke-width="1"/>
