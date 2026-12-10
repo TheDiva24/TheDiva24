@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="152" viewBox="0 0 1200 152" role="img" aria-label="End of transmission. Youssif H. Shrief, @TheDiva24.">
+  <defs>
+    <pattern id="end-dots-light" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="rgba(13,14,18,0.12)"/>
+    </pattern>
+    <linearGradient id="end-bar-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="52%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#FF2A3C"/>
+    </linearGradient>
+    <clipPath id="end-clip-light">
+      <rect x="0.5" y="0.5" width="1199" height="151" rx="2"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      @keyframes glideThumb {
+        0%, 100% { transform: translateX(0px); }
+        50% { transform: translateX(756px); }
+      }
+      .thumb-glide { animation: glideThumb 14s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .thumb-glide { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#end-clip-light)">
+    <rect x="0" y="0" width="1200" height="152" fill="#F4F6FF"/>
+    <rect x="0" y="0" width="1200" height="152" fill="url(#end-dots-light)"/>
+
+    <!-- Subtle kinetic wireframe echo -->
+    <text x="600" y="76" text-anchor="middle" fill="none" stroke="rgba(13,14,18,0.12)" stroke-width="1.2" font-size="44" font-weight="800" letter-spacing="6" class="sans">THEDIVA24</text>
+
+    <text x="600" y="56" text-anchor="middle" fill="#0D0E12" font-size="14" font-weight="700" letter-spacing="3.6" class="mono">//// END OF TRANSMISSION ////</text>
+    <text x="600" y="82" text-anchor="middle" fill="rgba(13,14,18,0.62)" font-size="13" font-weight="500" class="sans">See you on the other side  ·  Youssif H. Shrief (@TheDiva24)</text>
+
+    <!-- K/DA Chrome -> Crimson timeline scrubber -->
+    <rect x="220" y="114" width="760" height="2.5" fill="url(#end-bar-light)"/>
+    <g class="thumb-glide">
+      <rect x="218" y="110" width="10" height="10" fill="#FF2A3C" stroke="#0D0E12" stroke-width="1.2" transform="rotate(45 223 115)"/>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="151" rx="2" fill="none" stroke="rgba(13,14,18,0.16)" stroke-width="1"/>
+</svg>

@@ -1,0 +1,228 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Youssif H. Shrief — QA and Test Automation Engineer. K/DA THE BADDEST inspired kinetic chrome title card.">
+  <defs>
+    <!-- Matte obsidian dot-matrix texture (from baddest-scenes.js) -->
+    <pattern id="kda-dots-dark" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.0" fill="rgba(255,255,255,0.13)"/>
+    </pattern>
+
+    <!-- Diagonal speed-slash architectural pattern -->
+    <pattern id="kda-slash-dark" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(28)">
+      <line x1="0" y1="0" x2="0" y2="14" stroke="rgba(255,255,255,0.08)" stroke-width="2.2"/>
+    </pattern>
+
+    <!-- Liquid iridescent holographic chrome foil (exact baddest-shader.js K/DA palette) -->
+    <linearGradient id="holo-chrome-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1C2138"/>
+      <stop offset="22%" stop-color="#4EF2FF"/>
+      <stop offset="48%" stop-color="#7D8CFF"/>
+      <stop offset="72%" stop-color="#BA5CFF"/>
+      <stop offset="90%" stop-color="#EEF4FF"/>
+      <stop offset="100%" stop-color="#4EF2FF"/>
+    </linearGradient>
+
+    <!-- Animated flowing chrome ribbon gradient -->
+    <linearGradient id="holo-flow-dark" x1="0%" y1="20%" x2="100%" y2="80%">
+      <stop offset="0%" stop-color="#4EF2FF" stop-opacity="0.95">
+        <animate attributeName="stop-color" values="#4EF2FF;#7D8CFF;#BA5CFF;#EEF4FF;#4EF2FF" dur="9s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="45%" stop-color="#7D8CFF" stop-opacity="0.95">
+        <animate attributeName="stop-color" values="#7D8CFF;#BA5CFF;#EEF4FF;#4EF2FF;#7D8CFF" dur="9s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="78%" stop-color="#BA5CFF" stop-opacity="0.95">
+        <animate attributeName="stop-color" values="#BA5CFF;#EEF4FF;#4EF2FF;#7D8CFF;#BA5CFF" dur="9s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#EEF4FF" stop-opacity="0.95">
+        <animate attributeName="stop-color" values="#EEF4FF;#4EF2FF;#7D8CFF;#BA5CFF;#EEF4FF" dur="9s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <!-- K/DA timeline signature gradient (baddest-styles.css) -->
+    <linearGradient id="kda-bar-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4EF2FF"/>
+      <stop offset="55%" stop-color="#7D8CFF"/>
+      <stop offset="100%" stop-color="#FF2A3C"/>
+    </linearGradient>
+
+    <!-- Specular diagonal sheen sweep -->
+    <linearGradient id="sheen-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="hero-frame-dark">
+      <rect x="0.5" y="0.5" width="1199" height="419" rx="2"/>
+    </clipPath>
+    <clipPath id="prism-clip-dark">
+      <polygon points="944,72 1114,148 1114,274 944,348 774,274 774,148"/>
+    </clipPath>
+
+    <style>
+      .display { font-family: 'Arial Narrow', 'Impact', 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-variant-numeric: tabular-nums; }
+      @keyframes tickerScroll {
+        from { transform: translateX(0px); }
+        to { transform: translateX(-820px); }
+      }
+      @keyframes tickerScrollRev {
+        from { transform: translateX(-820px); }
+        to { transform: translateX(0px); }
+      }
+      @keyframes echoDriftA {
+        0%, 100% { transform: translateX(0px); opacity: 0.42; }
+        50% { transform: translateX(10px); opacity: 0.72; }
+      }
+      @keyframes echoDriftB {
+        0%, 100% { transform: translateX(0px); opacity: 0.34; }
+        50% { transform: translateX(-10px); opacity: 0.64; }
+      }
+      @keyframes prismSpin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes prismSpinRev {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(-360deg); }
+      }
+      @keyframes sheenGlide {
+        0% { transform: translateX(-340px) skewX(-24deg); }
+        100% { transform: translateX(520px) skewX(-24deg); }
+      }
+      @keyframes crimsonPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .ticker-top { animation: tickerScroll 22s linear infinite; }
+      .ticker-bot { animation: tickerScrollRev 26s linear infinite; }
+      .echo-a { animation: echoDriftA 6.4s ease-in-out infinite; }
+      .echo-b { animation: echoDriftB 6.4s ease-in-out infinite; }
+      .spin-slow { animation: prismSpin 28s linear infinite; transform-origin: 944px 210px; }
+      .spin-rev { animation: prismSpinRev 44s linear infinite; transform-origin: 944px 210px; }
+      .sheen-run { animation: sheenGlide 4.8s ease-in-out infinite; }
+      .c-pulse { animation: crimsonPulse 2.0s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .ticker-top, .ticker-bot, .echo-a, .echo-b, .spin-slow, .spin-rev, .sheen-run, .c-pulse { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#hero-frame-dark)">
+    <!-- Matte obsidian / ice-white base + dot-matrix field -->
+    <rect x="0" y="0" width="1200" height="420" fill="#0D0E12"/>
+    <rect x="0" y="30" width="1200" height="360" fill="url(#kda-dots-dark)"/>
+
+    <!-- Diagonal architectural slash zones (signature K/DA speed geometry) -->
+    <polygon points="620,30 740,30 610,390 490,390" fill="url(#kda-slash-dark)"/>
+    <polygon points="1090,30 1200,30 1200,220 1010,220" fill="url(#kda-slash-dark)"/>
+
+    <!-- Sweeping liquid holographic chrome diagonal ribbon across the stage -->
+    <polygon points="676,30 724,30 584,390 536,390" fill="url(#holo-flow-dark)" opacity="0.22"/>
+    <polygon points="736,30 743,30 603,390 596,390" fill="#FF2A3C" opacity="0.88"/>
+
+    <!-- Top kinetic marquee ticker strip -->
+    <rect x="0" y="0" width="1200" height="30" fill="#08090D"/>
+    <g class="ticker-top">
+      <text x="0" y="19" fill="rgba(255,255,255,0.72)" font-size="10.5" font-weight="700" letter-spacing="1.6" class="mono">//   THEDIVA24   //   QA &amp; TEST AUTOMATION   //   500+ SPECS   //   SELENIUM · CYPRESS · RESTASSURED · K6   //   2 YRS   //   THEDIVA24   //   QA &amp; TEST AUTOMATION   //   500+ SPECS   //   SELENIUM · CYPRESS · RESTASSURED · K6   //   2 YRS   //   THEDIVA24   //   QA &amp; TEST AUTOMATION   //   500+ SPECS   //   SELENIUM · CYPRESS · RESTASSURED · K6   //   2 YRS   </text>
+    </g>
+    <line x1="0" y1="30" x2="1200" y2="30" stroke="url(#kda-bar-dark)" stroke-width="2"/>
+
+    <!-- Left stage: Option 1 K/DA Kinetic Stacked Typography + Wireframe Echoes -->
+    <g>
+      <!-- Top HUD tag -->
+      <rect x="44" y="54" width="8" height="8" fill="#FF2A3C" transform="rotate(45 48 58)" class="c-pulse"/>
+      <text x="64" y="62" fill="rgba(255,255,255,0.78)" font-size="11" font-weight="700" letter-spacing="1.8" class="mono">HOLO // 01  ·  HORIZON II  ·  @THEDIVA24</text>
+
+      <!-- Kinetic wireframe echo behind hero name (upper) -->
+      <g class="echo-a">
+        <text x="42" y="138" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1.2" font-size="68" font-weight="800" letter-spacing="2.2" class="sans">YOUSSIF</text>
+      </g>
+      <!-- Kinetic wireframe echo behind hero name (lower cyan) -->
+      <g class="echo-b">
+        <text x="48" y="218" fill="none" stroke="rgba(78,242,255,0.34)" stroke-width="1.2" font-size="68" font-weight="800" letter-spacing="2.2" class="sans">H. SHRIEF</text>
+      </g>
+
+      <!-- Foreground sharp solid + chrome hero lockup -->
+      <text x="44" y="168" fill="#FFFFFF" font-size="60" font-weight="800" letter-spacing="-1.0" class="sans">YOUSSIF H. SHRIEF</text>
+
+      <!-- Crimson slash + subtitle bar -->
+      <rect x="44" y="190" width="114" height="24" rx="2" fill="#FF2A3C"/>
+      <text x="101" y="206" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="700" letter-spacing="1.4" class="mono">QA // SDET</text>
+
+      <text x="172" y="207" fill="#FFFFFF" font-size="16" font-weight="600" letter-spacing="0.4" class="sans">Test Automation &amp; Computer Engineer</text>
+
+      <text x="44" y="246" fill="rgba(255,255,255,0.78)" font-size="14" font-weight="400" class="sans">2 years engineering UI, REST API, SQL, mobile &amp; load verification suites.</text>
+
+      <!-- Sharp architectural stat bar -->
+      <line x1="44" y1="278" x2="554" y2="278" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+      <rect x="44" y="277" width="132" height="2.5" fill="url(#kda-bar-dark)"/>
+
+      <g class="mono">
+        <text x="44" y="306" fill="#4EF2FF" font-size="22" font-weight="700">500+</text>
+        <text x="44" y="324" fill="rgba(255,255,255,0.44)" font-size="10" letter-spacing="1.2">AUTOMATED SPECS</text>
+
+        <line x1="174" y1="290" x2="174" y2="328" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+        <text x="192" y="306" fill="#FFFFFF" font-size="22" font-weight="700">2 YRS</text>
+        <text x="192" y="324" fill="rgba(255,255,255,0.44)" font-size="10" letter-spacing="1.2">QA AUTOMATION</text>
+
+        <line x1="316" y1="290" x2="316" y2="328" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+        <text x="334" y="306" fill="#FFFFFF" font-size="22" font-weight="700">12+</text>
+        <text x="334" y="324" fill="rgba(255,255,255,0.44)" font-size="10" letter-spacing="1.2">SUITES SHIPPED</text>
+
+        <line x1="444" y1="290" x2="444" y2="328" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+        <text x="462" y="306" fill="#FF2A3C" font-size="22" font-weight="700">20+</text>
+        <text x="462" y="324" fill="rgba(255,255,255,0.44)" font-size="10" letter-spacing="1.2">PLANS &amp; REPORTS</text>
+      </g>
+
+      <text x="44" y="366" fill="rgba(255,255,255,0.44)" font-size="10.5" letter-spacing="1.3" class="mono">//// 04  ·  JAVA 17 · PYTHON · SELENIUM 4 · CYPRESS · RESTASSURED · K6  ·  EGYPT</text>
+    </g>
+
+    <!-- Right stage: Holographic Faceted K/DA Prism Emblem -->
+    <g>
+      <!-- Outer slow-rotating wireframe hexagon & diamond reticles -->
+      <g class="spin-rev">
+        <polygon points="944,54 1130,138 1130,282 944,366 758,282 758,138" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1" stroke-dasharray="6 6"/>
+      </g>
+      <g class="spin-slow">
+        <rect x="828" y="94" width="232" height="232" fill="none" stroke="rgba(78,242,255,0.34)" stroke-width="1.1" transform="rotate(45 944 210)"/>
+      </g>
+
+      <!-- Faceted Holographic Foil Hexagon -->
+      <g clip-path="url(#prism-clip-dark)">
+        <rect x="760" y="64" width="370" height="296" fill="url(#holo-flow-dark)" opacity="0.88"/>
+        <!-- Internal crystal facet planes -->
+        <polygon points="944,72 1114,148 944,210" fill="#FFFFFF" opacity="0.22"/>
+        <polygon points="774,148 944,72 944,210" fill="#0D0E12" opacity="0.24"/>
+        <polygon points="774,274 944,210 944,348" fill="#FFFFFF" opacity="0.16"/>
+        <polygon points="1114,274 944,348 944,210" fill="#0D0E12" opacity="0.34"/>
+        <line x1="774" y1="148" x2="1114" y2="274" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1"/>
+        <line x1="1114" y1="148" x2="774" y2="274" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+        <!-- Animated specular glint sweeping over chrome facets -->
+        <rect x="760" y="60" width="90" height="310" fill="url(#sheen-dark)" class="sheen-run"/>
+      </g>
+
+      <!-- Crisp white prism frame + matte obsidian inner diamond core -->
+      <polygon points="944,72 1114,148 1114,274 944,348 774,274 774,148" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-opacity="0.85"/>
+      <polygon points="944,124 1030,210 944,296 858,210" fill="#0D0E12" stroke="#FFFFFF" stroke-width="1.5"/>
+      <polygon points="944,136 1018,210 944,284 870,210" fill="none" stroke="url(#kda-bar-dark)" stroke-width="1.2"/>
+
+      <!-- Inner K/DA QA Monogram -->
+      <text x="944" y="196" text-anchor="middle" fill="rgba(255,255,255,0.44)" font-size="10" font-weight="700" letter-spacing="2.2" class="mono">QA // 24</text>
+      <text x="944" y="226" text-anchor="middle" fill="#FFFFFF" font-size="30" font-weight="800" letter-spacing="1.4" class="sans">DIVA</text>
+      <rect x="940" y="242" width="8" height="8" fill="#FF2A3C" transform="rotate(45 944 246)" class="c-pulse"/>
+
+      <!-- Corner technical stamps -->
+      <text x="1164" y="62" text-anchor="end" fill="rgba(255,255,255,0.44)" font-size="10.5" font-weight="700" letter-spacing="1.4" class="mono">CHROME // DARK</text>
+      <text x="1164" y="366" text-anchor="end" fill="rgba(255,255,255,0.44)" font-size="10.5" letter-spacing="1.2" class="mono">SYS.VERIFY [OK]</text>
+    </g>
+
+    <!-- Bottom kinetic marquee ticker strip -->
+    <line x1="0" y1="390" x2="1200" y2="390" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+    <rect x="0" y="390" width="1200" height="30" fill="#08090D"/>
+    <g class="ticker-bot">
+      <text x="0" y="409" fill="rgba(255,255,255,0.72)" font-size="10.5" font-weight="700" letter-spacing="1.6" class="mono">////   YOUSSIF H. SHRIEF   //   BREAKING CODE SO YOU DON'T HAVE TO   //   12+ QA SUITES   //   JAVA &amp; PYTHON   //   EGYPT   ////   YOUSSIF H. SHRIEF   //   BREAKING CODE SO YOU DON'T HAVE TO   //   12+ QA SUITES   //   JAVA &amp; PYTHON   //   EGYPT   ////   YOUSSIF H. SHRIEF   //   BREAKING CODE SO YOU DON'T HAVE TO   //   12+ QA SUITES   //   JAVA &amp; PYTHON   //   EGYPT   </text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="419" rx="2" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+</svg>

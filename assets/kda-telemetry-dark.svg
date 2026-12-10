@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="344" viewBox="0 0 1200 344" role="img" aria-label="K/DA Telemetry deck for Horizon II: 500+ automated specs, 2 years QA automation, 12+ QA suites shipped, 20+ test plans and reports, 88.6 percent Java.">
+  <defs>
+    <linearGradient id="kda-tel-bar-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4EF2FF"/>
+      <stop offset="55%" stop-color="#8B7BFF"/>
+      <stop offset="100%" stop-color="#FF2A3C"/>
+    </linearGradient>
+    <linearGradient id="kda-scan-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="tel-clip-dark">
+      <rect x="0.5" y="0.5" width="1199" height="343" rx="2"/>
+    </clipPath>
+    <clipPath id="spec-clip-dark">
+      <rect x="824" y="102" width="336" height="22" rx="2"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-variant-numeric: tabular-nums; }
+      @keyframes radarSpin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes peakPulse {
+        0%, 100% { transform: scale(1); opacity: 0.95; }
+        50% { transform: scale(1.85); opacity: 0.15; }
+      }
+      @keyframes scanSweep {
+        0% { transform: translateX(-80px); }
+        100% { transform: translateX(420px); }
+      }
+      @keyframes playheadSlide {
+        0%, 100% { transform: translateX(0px); }
+        50% { transform: translateX(332px); }
+      }
+      .radar { animation: radarSpin 14s linear infinite; transform-origin: 196px 196px; }
+      .peak-ring { animation: peakPulse 2.4s ease-out infinite; transform-origin: 237.2px 221.0px; }
+      .scan-bar { animation: scanSweep 4.6s linear infinite; }
+      .playhead { animation: playheadSlide 12s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .radar, .peak-ring, .scan-bar, .playhead { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#tel-clip-dark)">
+    <rect x="0" y="0" width="1200" height="344" fill="#0D0E12"/>
+    <rect x="0" y="0" width="1200" height="2.5" fill="url(#kda-tel-bar-dark)"/>
+
+    <!-- Header bar -->
+    <rect x="24" y="22" width="7" height="7" fill="#FF2A3C" transform="rotate(45 27.5 25.5)"/>
+    <text x="42" y="30" fill="#FFFFFF" font-size="11" font-weight="700" letter-spacing="1.8" class="mono">TELEMETRY // 02  ·  HORIZON II  ·  @THEDIVA24</text>
+    <text x="1176" y="30" text-anchor="end" fill="rgba(255,255,255,0.44)" font-size="10.5" font-weight="700" letter-spacing="1.4" class="mono">//// 2-YEAR QA + GITHUB METRICS</text>
+    <line x1="20" y1="46" x2="1180" y2="46" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+
+    <!-- Panel 1: Orbital Cadence -->
+    <rect x="20" y="64" width="352" height="260" rx="2" fill="#12141C" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+    <rect x="20" y="64" width="352" height="2" fill="#4EF2FF"/>
+    <text x="38" y="90" fill="rgba(255,255,255,0.74)" font-size="10.5" font-weight="700" letter-spacing="1.5" class="mono">ORBIT // 12-MONTH CADENCE</text>
+
+    <circle cx="196" cy="196" r="26" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1" stroke-dasharray="2 4"/>
+    <circle cx="196" cy="196" r="48" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1" stroke-dasharray="2 4"/>
+    <circle cx="196" cy="196" r="70" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+    <line x1="122" y1="196" x2="270" y2="196" stroke="rgba(255,255,255,0.09)" stroke-width="0.9"/>
+    <line x1="196" y1="122" x2="196" y2="270" stroke="rgba(255,255,255,0.09)" stroke-width="0.9"/>
+
+    <g class="radar">
+      <line x1="196" y1="196" x2="196" y2="126" stroke="#4EF2FF" stroke-width="1.3" stroke-opacity="0.55"/>
+    </g>
+
+    <path d="M 186.2 157.2 Q 196.0 152.4 209.1 151.5 Q 222.2 150.6 233.7 159.1 Q 245.2 167.6 233.6 181.8 Q 222.0 196.0 239.3 213.5 Q 256.6 231.0 235.0 228.6 Q 213.4 226.1 204.7 224.1 Q 196.0 222.0 182.9 231.7 Q 169.8 241.4 171.6 225.2 Q 173.5 209.0 171.7 202.5 Q 170.0 196.0 171.7 189.5 Q 173.5 183.0 174.9 172.5 Q 176.4 162.1 186.2 157.2 Z" fill="rgba(78,242,255,0.10)" stroke="#4EF2FF" stroke-width="2" stroke-linejoin="round"/>
+
+    <!-- Animated orbital beacon tracing the trajectory -->
+    <circle r="3.4" fill="#FFFFFF">
+      <animateMotion dur="9s" repeatCount="indefinite" path="M 186.2 157.2 Q 196.0 152.4 209.1 151.5 Q 222.2 150.6 233.7 159.1 Q 245.2 167.6 233.6 181.8 Q 222.0 196.0 239.3 213.5 Q 256.6 231.0 235.0 228.6 Q 213.4 226.1 204.7 224.1 Q 196.0 222.0 182.9 231.7 Q 169.8 241.4 171.6 225.2 Q 173.5 209.0 171.7 202.5 Q 170.0 196.0 171.7 189.5 Q 173.5 183.0 174.9 172.5 Q 176.4 162.1 186.2 157.2 Z"/>
+    </circle>
+
+    <!-- Crimson peak marker on APR -->
+    <circle cx="237.2" cy="221.0" r="6.5" fill="none" stroke="#FF2A3C" stroke-width="1.3" class="peak-ring"/>
+    <rect x="234.0" y="217.8" width="6.4" height="6.4" fill="#FF2A3C" transform="rotate(45 237.2 221.0)"/>
+
+    <!-- Center diamond -->
+    <rect x="192.8" y="192.8" width="6.4" height="6.4" fill="#FFFFFF" transform="rotate(45 196 196)"/>
+    <text x="196.0" y="115.5" text-anchor="middle" fill="rgba(255,255,255,0.44)" font-size="9.5" font-weight="700" class="mono">DEC</text><text x="280.0" y="199.5" text-anchor="middle" fill="rgba(255,255,255,0.44)" font-size="9.5" font-weight="700" class="mono">MAR</text><text x="273.9" y="244.5" text-anchor="middle" fill="#FF2A3C" font-size="9.5" font-weight="700" class="mono">APR</text><text x="196.0" y="283.5" text-anchor="middle" fill="rgba(255,255,255,0.44)" font-size="9.5" font-weight="700" class="mono">JUN</text><text x="112.0" y="199.5" text-anchor="middle" fill="rgba(255,255,255,0.44)" font-size="9.5" font-weight="700" class="mono">SEP</text>
+
+    <text x="38" y="306" fill="rgba(255,255,255,0.44)" font-size="10.5" class="mono">28 contribs · 16 active days · Peak: APR</text>
+
+    <!-- Panel 2: Instrument Readout -->
+    <rect x="392" y="64" width="388" height="260" rx="2" fill="#12141C" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+    <rect x="392" y="64" width="388" height="2" fill="#FF2A3C"/>
+    <text x="412" y="90" fill="rgba(255,255,255,0.74)" font-size="10.5" font-weight="700" letter-spacing="1.5" class="mono">READOUT // QA AUTOMATION</text>
+
+    <line x1="412" y1="108" x2="760" y2="108" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+    <line x1="586" y1="108" x2="586" y2="256" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+    <line x1="412" y1="182" x2="760" y2="182" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+
+    <!-- Cell 1 -->
+    <text x="412" y="132" fill="rgba(255,255,255,0.44)" font-size="10" font-weight="700" letter-spacing="1.2" class="mono">AUTOMATED SPECS</text>
+    <text x="412" y="166" fill="#FF2A3C" font-size="28" font-weight="800" class="mono">500+</text>
+    <text x="492" y="166" fill="rgba(255,255,255,0.74)" font-size="10.5" class="mono">E2E · API · CI</text>
+
+    <!-- Cell 2 -->
+    <text x="606" y="132" fill="rgba(255,255,255,0.44)" font-size="10" font-weight="700" letter-spacing="1.2" class="mono">HORIZON</text>
+    <text x="606" y="166" fill="#FFFFFF" font-size="28" font-weight="800" class="mono">2 yrs</text>
+    <text x="698" y="166" fill="rgba(255,255,255,0.44)" font-size="10.5" class="mono">since 2024</text>
+
+    <!-- Cell 3 -->
+    <text x="412" y="208" fill="rgba(255,255,255,0.44)" font-size="10" font-weight="700" letter-spacing="1.2" class="mono">QA SUITES SHIPPED</text>
+    <text x="412" y="242" fill="#4EF2FF" font-size="28" font-weight="800" class="mono">12+</text>
+    <text x="474" y="242" fill="rgba(255,255,255,0.74)" font-size="10.5" class="mono">Web · API · App</text>
+
+    <!-- Cell 4 -->
+    <text x="606" y="208" fill="rgba(255,255,255,0.44)" font-size="10" font-weight="700" letter-spacing="1.2" class="mono">PLANS &amp; REPORTS</text>
+    <text x="606" y="242" fill="#FFFFFF" font-size="28" font-weight="800" class="mono">20+</text>
+    <text x="668" y="242" fill="rgba(255,255,255,0.74)" font-size="10.5" class="mono">Plans · DB · QA</text>
+
+    <!-- Animated K/DA timeline scrubber inside Panel 2 -->
+    <rect x="412" y="274" width="348" height="2.5" fill="url(#kda-tel-bar-dark)"/>
+    <g class="playhead">
+      <rect x="416" y="271" width="8" height="8" fill="#FFFFFF" stroke="#0D0E12" stroke-width="1" transform="rotate(45 420 275)"/>
+    </g>
+
+    <text x="412" y="306" fill="rgba(255,255,255,0.44)" font-size="10.5" class="mono">STACK: SELENIUM · CYPRESS · RESTASSURED · K6</text>
+
+    <!-- Panel 3: Spectral Composition -->
+    <rect x="800" y="64" width="380" height="260" rx="2" fill="#12141C" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+    <rect x="800" y="64" width="380" height="2" fill="#8B7BFF"/>
+    <text x="824" y="90" fill="rgba(255,255,255,0.74)" font-size="10.5" font-weight="700" letter-spacing="1.5" class="mono">SPECTRUM // LANGUAGE BYTES</text>
+
+    <rect x="824" y="102" width="336" height="22" rx="2" fill="#08090D"/>
+    <g clip-path="url(#spec-clip-dark)">
+      <rect x="824.0" y="102" width="297.7" height="22" fill="#4EF2FF" opacity="0.92"/><rect x="1121.7" y="102" width="26.5" height="22" fill="#8B7BFF" opacity="0.92"/><rect x="1148.2" y="102" width="5.7" height="22" fill="#D16BFF" opacity="0.92"/><rect x="1154.0" y="102" width="5.0" height="22" fill="#FF2A3C" opacity="0.92"/><rect x="1159.0" y="102" width="4.0" height="22" fill="#E2ECFF" opacity="0.92"/>
+      <line x1="838.0" y1="102" x2="838.0" y2="124" stroke="#08090D" stroke-width="1" stroke-opacity="0.6"/><line x1="852.0" y1="102" x2="852.0" y2="124" stroke="#08090D" stroke-width="1" stroke-opacity="0.6"/><line x1="866.0" y1="102" x2="866.0" y2="124" stroke="#08090D" stroke-width="1" stroke-opacity="0.6"/><line x1="880.0" y1="102" x2="880.0" y2="124" stroke="#08090D" stroke-width="1" stroke-opacity="0.6"/><line x1="894.0" y1="102" x2="894.0" y2="124" stroke="#08090D" stroke-width="1" stroke-opacity="0.6"/><line x1="908.0" y1="102" x2="908.0" y2="124" stroke="#08090D" stroke-width="1" stroke-opacity="0.6"/><line x1="922.0" y1="102" x2="922.0" y2="124" stroke="#08090D" stroke-width="1" stroke-opacity="0.6"/><line x1="936.0" y1="102" x2="936.0" y2="124" stroke="#08090D" stroke-width="1" stroke-opacity="0.6"/><line x1="950.0" y1="102" x2="950.0" y2="124" stroke="#08090D" stroke-width="1" stroke-opacity="0.6"/><line x1="964.0" y1="102" x2="964.0" y2="124" stroke="#08090D" stroke-width="1" stroke-opacity="0.6"/><line x1="978.0" y1="102" x2="978.0" y2="124" stroke="#08090D" stroke-width="1" stroke-opacity="0.6"/><line x1="992.0" y1="102" x2="992.0" y2="124" stroke="#08090D" stroke-width="1" stroke-opacity="0.6"/><line x1="1006.0" y1="102" x2="1006.0" y2="124" stroke="#08090D" stroke-width="1" stroke-opacity="0.6"/><line x1="1020.0" y1="102" x2="1020.0" y2="124" stroke="#08090D" stroke-width="1" stroke-opacity="0.6"/><line x1="1034.0" y1="102" x2="1034.0" y2="124" stroke="#08090D" stroke-width="1" stroke-opacity="0.6"/><line x1="1048.0" y1="102" x2="1048.0" y2="124" stroke="#08090D" stroke-width="1" stroke-opacity="0.6"/><line x1="1062.0" y1="102" x2="1062.0" y2="124" stroke="#08090D" stroke-width="1" stroke-opacity="0.6"/><line x1="1076.0" y1="102" x2="1076.0" y2="124" stroke="#08090D" stroke-width="1" stroke-opacity="0.6"/><line x1="1090.0" y1="102" x2="1090.0" y2="124" stroke="#08090D" stroke-width="1" stroke-opacity="0.6"/><line x1="1104.0" y1="102" x2="1104.0" y2="124" stroke="#08090D" stroke-width="1" stroke-opacity="0.6"/><line x1="1118.0" y1="102" x2="1118.0" y2="124" stroke="#08090D" stroke-width="1" stroke-opacity="0.6"/><line x1="1132.0" y1="102" x2="1132.0" y2="124" stroke="#08090D" stroke-width="1" stroke-opacity="0.6"/><line x1="1146.0" y1="102" x2="1146.0" y2="124" stroke="#08090D" stroke-width="1" stroke-opacity="0.6"/>
+      <rect x="824" y="102" width="64" height="22" fill="url(#kda-scan-dark)" class="scan-bar"/>
+    </g>
+    <rect x="824" y="102" width="336" height="22" rx="2" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+
+    <rect x="824" y="150" width="7" height="7" fill="#4EF2FF" transform="rotate(45 827.5 153.5)"/><text x="842" y="158" fill="#FFFFFF" font-size="12" font-weight="500" class="sans">Java</text><text x="1062" y="158" text-anchor="end" fill="rgba(255,255,255,0.44)" font-size="11" class="mono">145.5 KB</text><text x="1160" y="158" text-anchor="end" fill="rgba(255,255,255,0.74)" font-size="11.5" font-weight="700" class="mono">88.6%</text><rect x="824" y="180" width="7" height="7" fill="#8B7BFF" transform="rotate(45 827.5 183.5)"/><text x="842" y="188" fill="#FFFFFF" font-size="12" font-weight="500" class="sans">JavaScript</text><text x="1062" y="188" text-anchor="end" fill="rgba(255,255,255,0.44)" font-size="11" class="mono">12.9 KB</text><text x="1160" y="188" text-anchor="end" fill="rgba(255,255,255,0.74)" font-size="11.5" font-weight="700" class="mono">7.9%</text><rect x="824" y="210" width="7" height="7" fill="#D16BFF" transform="rotate(45 827.5 213.5)"/><text x="842" y="218" fill="#FFFFFF" font-size="12" font-weight="500" class="sans">Batchfile</text><text x="1062" y="218" text-anchor="end" fill="rgba(255,255,255,0.44)" font-size="11" class="mono">2.9 KB</text><text x="1160" y="218" text-anchor="end" fill="rgba(255,255,255,0.74)" font-size="11.5" font-weight="700" class="mono">1.7%</text><rect x="824" y="240" width="7" height="7" fill="#FF2A3C" transform="rotate(45 827.5 243.5)"/><text x="842" y="248" fill="#FFFFFF" font-size="12" font-weight="500" class="sans">PowerShell</text><text x="1062" y="248" text-anchor="end" fill="rgba(255,255,255,0.44)" font-size="11" class="mono">2.4 KB</text><text x="1160" y="248" text-anchor="end" fill="rgba(255,255,255,0.74)" font-size="11.5" font-weight="700" class="mono">1.4%</text><rect x="824" y="270" width="7" height="7" fill="#E2ECFF" transform="rotate(45 827.5 273.5)"/><text x="842" y="278" fill="#FFFFFF" font-size="12" font-weight="500" class="sans">CSS</text><text x="1062" y="278" text-anchor="end" fill="rgba(255,255,255,0.44)" font-size="11" class="mono">548 B</text><text x="1160" y="278" text-anchor="end" fill="rgba(255,255,255,0.74)" font-size="11.5" font-weight="700" class="mono">0.3%</text>
+
+    <text x="824" y="306" fill="rgba(255,255,255,0.44)" font-size="10.5" class="mono">164.2 KB ACROSS ORIGINAL PUBLIC REPOS</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="343" rx="2" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+</svg>

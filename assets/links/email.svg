@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="78" height="28" viewBox="0 0 78 28" role="img" aria-label="Email">
-  <rect x="0.5" y="0.5" width="77" height="27" rx="7" fill="#14151B" stroke="#2D313D" stroke-width="1"/>
-  <g transform="translate(10, 7)" fill="none" stroke="#F59E0B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="1" y="2.5" width="12" height="9" rx="1.5"/><path d="M1.5 3.5 L7 7.8 L12.5 3.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="28" viewBox="0 0 84 28" role="img" aria-label="EMAIL">
+  <rect x="0.5" y="0.5" width="83" height="27" rx="2" fill="#0D0E12" stroke="#303646" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="3" height="27" fill="#FF2A3C"/>
+  <g transform="translate(12, 7)" fill="none" stroke="#4EF2FF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="2.5" width="12" height="9" rx="1"/><path d="M1.5 3.5 L7 7.8 L12.5 3.5"/>
   </g>
-  <text x="30" y="18" fill="#F4F1EA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Email</text>
+  <text x="32" y="18" fill="#FFFFFF" font-family="ui-monospace, 'SFMono-Regular', Consolas, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.0">EMAIL</text>
 </svg>

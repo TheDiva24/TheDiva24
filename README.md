@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.svg">
-  <img alt="Youssif H. Shrief: QA & Test Automation Engineer with 2 years experience, 500+ automated specs, and 12+ QA suites shipped. Animated Singularity title card." src="./assets/singularity-hero-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/kda-hero-dark.svg">
+  <img alt="Youssif H. Shrief: QA & Test Automation Engineer with 2 years experience, 500+ automated specs, and 12+ QA suites shipped. K/DA THE BADDEST inspired animated chrome title card." src="./assets/kda-hero-light.svg" width="100%">
 </picture>
 </p>
 
@@ -11,7 +11,7 @@
   <a href="mailto:yousafhany010@gmail.com"><img src="./assets/links/email.svg" alt="Email" height="28"></a>
 </p>
 
-> **Mission brief.** I spend my time on the verification layer that keeps software honest — **2 years** building UI automation, REST API contracts, SQL database checks, mobile test suites, and load tests across **12+ projects** and **500+ automated specs**. My public showcase **[E-Commerce-Website](https://github.com/TheDiva24/E-Commerce-Website)** demonstrates that full-stack architecture in Java 17, Selenium 4, RestAssured 5, TestNG, and Allure 2.
+> **Mission brief.** I work on the verification layer that keeps software honest — **2 years** building UI automation, REST API contracts, SQL database checks, mobile test suites, and load tests across **12+ projects** and **500+ automated specs**. My public showcase **[E-Commerce-Website](https://github.com/TheDiva24/E-Commerce-Website)** demonstrates that full-stack architecture in Java 17, Selenium 4, RestAssured 5, TestNG, and Allure 2.
 >
 > **Current objective.** Scaling CI/CD-integrated regression pipelines across E2E, API, mobile, and performance layers with Selenium, Cypress, RestAssured, k6, and JMeter.
 
@@ -19,21 +19,21 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-telemetry-dark.svg">
-  <img alt="Mission telemetry for Horizon II: 2 years QA automation experience, 500+ automated specs (E2E, API, CI), 12+ QA suites shipped, 20+ test plans and reports, and public GitHub spectral composition led by 88.6% Java." src="./assets/singularity-telemetry-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/kda-telemetry-dark.svg">
+  <img alt="K/DA Telemetry for Horizon II: 2 years QA automation experience, 500+ automated specs (E2E, API, CI), 12+ QA suites shipped, 20+ test plans and reports, and public GitHub spectral composition led by 88.6% Java." src="./assets/kda-telemetry-light.svg" width="100%">
 </picture>
 </p>
 
 <details>
 <summary><sub>Reading the instruments</sub></summary>
 
-- **Accretion disk:** four concentric particle rings orbiting at differential Keplerian speeds — inner rings orbit faster than outer rings around the event horizon, paired with relativistic photon-ring lensing.
-- **Orbit:** public GitHub contributions across the last 12 months plotted as a closed polar trajectory, traced continuously by an orbital beacon; the pulsing marker highlights the busiest month (`Apr`).
-- **Instrument readout:** two-year QA & automation track record across freelance and engineering projects (`500+` automated specs across E2E, API, and CI/CD, `12+` QA suites shipped, `20+` test plans and reports).
-- **Spectral composition:** language share by bytes across original public repositories (`88.6%` Java, `7.9%` JavaScript, `1.7%` Batchfile, `1.4%` PowerShell, `0.3%` CSS) with an animated wavelength scan.
-- **Light theme:** rendered as an archival photographic negative, the way astronomical survey plates were printed.
+- **Chrome prism & kinetic echoes:** faceted iridescent holographic foil (`#4EF2FF → #7D8CFF → #BA5CFF → #EEF4FF`) with sweeping specular sheen, opposing wireframe typography echoes, and scrolling marquee tickers inspired by K/DA *THE BADDEST*.
+- **Orbit:** public GitHub contributions across the last 12 months plotted as a closed polar trajectory, traced continuously by an orbital beacon; the pulsing crimson diamond marks the busiest month (`APR`).
+- **Readout:** two-year QA & automation track record (`500+` automated specs across E2E, API, and CI/CD, `12+` QA suites shipped, `20+` test plans and reports) with an animated timeline scrubber.
+- **Spectrum:** language share by bytes across original public repositories (`88.6%` Java, `7.9%` JavaScript, `1.7%` Batchfile, `1.4%` PowerShell, `0.3%` CSS) with an animated chrome glint scan.
+- **Light theme:** editorial ice-chrome daylight mode with matte obsidian typography and electric crimson accents.
 
-<sub>Artwork: custom animated SVG · template: Singularity (customized for @TheDiva24). All motion pauses automatically if your system prefers reduced motion.</sub>
+<sub>Artwork: custom animated SVG · K/DA Chrome Edition for @TheDiva24. All motion pauses automatically if your system prefers reduced motion.</sub>
 
 </details>
 
@@ -50,7 +50,7 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-end-dark.svg">
-  <img alt="End of transmission. See you on the other side." src="./assets/singularity-end-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/kda-end-dark.svg">
+  <img alt="End of transmission. See you on the other side." src="./assets/kda-end-light.svg" width="100%">
 </picture>
 </p>
