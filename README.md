@@ -1,84 +1,70 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=auto&height=300&section=header&text=Youssif&fontSize=90&animation=fadeIn&fontAlignY=38&desc=QA%20Engineer%20|%20Automation%20Specialist&descAlignY=51&descAlign=62)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+  <img alt="Youssif H. Shrief, QA and test automation engineer" src="./assets/banner-dark.svg" width="100%" />
+</picture>
 
-<div align="center">
+<br />
 
-# Hi there, I'm Youssif! 👋
-### <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F7F7F7&width=435&lines=QA+Engineer+%7C+Automation+%26+Manual;Quality+Assurance+Specialist;Breaking+Code+So+You+Don't+Have+To" alt="Typing SVG" />
+<p>
+  <a href="https://www.linkedin.com/in/yossifshreif/"><strong>LinkedIn</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:yousafhany010@gmail.com">yousafhany010@gmail.com</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <span>Egypt</span>
+</p>
 
----
+<br />
 
-### *“Quality is not an act, it is a habit.”* — Aristotle
+## Background
 
-<a href="https://www.linkedin.com/in/yossifshreif/">
-  <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:yousafhany010@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
+Computer engineer and QA automation engineer working across UI, REST API, SQL database, and performance testing. I structure test frameworks around Page Object Model, explicit waits, thread-safe browser execution, and Allure reporting so failures point directly to the root cause.
 
-<br/>
+<br />
 
-![Profile Views](https://komarev.com/ghpvc/?username=TheDiva24&color=blueviolet&style=flat-square)
+## Featured work
 
-</div>
+### [E-Commerce-Website](https://github.com/TheDiva24/E-Commerce-Website)
 
----
+Full-stack test suite for `automationexercise.com` built with Java 17, Maven, Selenium 4, RestAssured 5, TestNG, Log4j2, and Allure 2.
 
-## 👨‍💻 About Me
+| Range | Layer | Implementation | Volume |
+| :--- | :--- | :--- | ---: |
+| `TC01–TC26` | UI end-to-end | Selenium 4, Page Object Model, `ThreadLocal` WebDriver, Chrome/Firefox/Edge + headless config | `26 specs` |
+| `API01–API14` | REST API | RestAssured 5, Jackson JSON assertions, auth and endpoint contract coverage | `14 specs` |
+| `DB & Plan` | Database and manual | Sakila SQL test cases, manual execution report, API report, formal test plan | `4 reports` |
 
-I'm a passionate **QA Engineer** dedicated to ensuring software quality through robust automation frameworks and meticulous manual exploration. My goal is to deliver bug-free, high-performance applications that users love.
+<details>
+<summary>Framework architecture</summary>
 
-- 🔭 I’m currently improving my **Automation Testing** skills.
-- 🌱 Learning more about **API Testing with Postman**.
-- 👯 I’m looking to collaborate on **Open Source QA Frameworks**.
-- 💬 Ask me about **Shift-Left testing** or **TDD/BDD**.
+```text
+Test Layer (TestNG)        TC01–TC26 (UI) · API01–API14 (REST)
+  └─ BaseTest              @BeforeMethod driver setup · @AfterMethod teardown & Log4j2 logs
+       └─ Page Objects     Locators and page actions separated from assertions
+            └─ BasePage    Explicit waits · ad-iframe dismissal · JS click fallback
+                 └─ Core   ThreadLocal DriverManager · WaitUtils · ConfigReader
+```
 
----
+</details>
 
-## 🛠️ Tech Stack & Tools
+<br />
 
-<div align="center">
+## Tools and environments
 
-| Automation | Languages | Performance | API Testing | Mobile |
-| :---: | :---: | :---: | :---: | :---: |
-| ![Selenium](https://img.shields.io/badge/-selenium-%2343B02A?style=for-the-badge&logo=selenium&logoColor=white) <br> ![Cypress](https://img.shields.io/badge/-cypress-%2317202C?style=for-the-badge&logo=cypress&logoColor=white) | ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white) <br> ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) | ![JMeter](https://img.shields.io/badge/-jmeter-%23D22128?style=for-the-badge&logo=apachejmeter&logoColor=white) <br> ![K6](https://img.shields.io/badge/-k6-%237D64FF?style=for-the-badge&logo=k6&logoColor=white) | ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) | ![Appium](https://img.shields.io/badge/Appium-41c4ff?style=for-the-badge&logo=appium&logoColor=black) <br> ![BrowserStack](https://img.shields.io/badge/BrowserStack-00358E?style=for-the-badge&logo=browserstack&logoColor=white) |
+| Domain | Stack |
+| :--- | :--- |
+| UI automation | Selenium 4 · Cypress |
+| API testing | RestAssured 5 · Postman |
+| Performance | Apache JMeter · k6 |
+| Mobile and cloud | Appium · BrowserStack |
+| Languages and data | Java · Python · SQL |
+| Execution and reporting | TestNG · Maven · Allure 2 · Log4j2 · Git · GitHub Actions |
 
-</div>
+<br />
 
----
+## Working principles
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<a href="https://github.com/StartInw/StartInw">
-  <img height="180" align="center" src="https://github-readme-stats.vercel.app/api?username=TheDiva24&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=F1F1F1" />
-</a>
-<a href="https://github.com/StartInw/StartInw">
-  <img height="180" align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheDiva24&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF" />
-</a>
-
-<br/>
-
-<a href="https://github.com/StartInw/StartInw">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=TheDiva24&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub Streak" />
-</a>
-
-</div>
-
----
-
-## 🧪 Testing Workflow
-
-1.  **Requirement Analysis**: Understanding the "Why" before the "How".
-2.  **Test Planning**: Mapping out the strategy and scope.
-3.  **Design & Development**: Writing scalable and maintainable scripts.
-4.  **Execution & Reporting**: Finding bugs and providing actionable insights.
-5.  **Closure**: Ensuring the definition of done is met.
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=100&section=footer" width="100%" /> 
-  <sub>Let's connect and build something awesome!</sub>
-</div>
+- **Separate test logic from page mechanics** — keep assertions in test classes and locators, waits, and recovery behavior in page objects
+- **Match the layer to the check** — verify auth, payloads, and state changes at the API and SQL layers before exercising full browser journeys
+- **Leave a clear trail on failure** — attach Allure steps, structured Log4j2 logs, and reproducible steps so defects close without back-and-forth
+- **Review requirements before code lands** — surface ambiguous edge cases during planning rather than after release
