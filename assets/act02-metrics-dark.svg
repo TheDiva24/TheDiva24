@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="224" viewBox="0 0 1200 224" role="img" aria-label="Act 02 Track Record: 500+ automated specs, 2 years QA engineering, 12+ suites shipped, 20+ test plans and reports.">
+  <defs>
+    <linearGradient id="holo-s2-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4EF2FF">
+        <animate attributeName="stop-color" values="#4EF2FF;#7D8CFF;#BA5CFF;#EDF5FF;#4EF2FF" dur="7.5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#7D8CFF">
+        <animate attributeName="stop-color" values="#7D8CFF;#BA5CFF;#EDF5FF;#4EF2FF;#7D8CFF" dur="7.5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#BA5CFF">
+        <animate attributeName="stop-color" values="#BA5CFF;#EDF5FF;#4EF2FF;#7D8CFF;#BA5CFF" dur="7.5s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="sheen-s2-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip-s2-dark">
+      <rect x="0.5" y="0.5" width="1199" height="223" rx="2"/>
+    </clipPath>
+    <clipPath id="chrome-card-clip-dark">
+      <rect x="306" y="48" width="288" height="156" rx="2"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-variant-numeric: tabular-nums; }
+      @keyframes sheen2 {
+        0% { transform: translateX(-180px) skewX(-24deg); }
+        100% { transform: translateX(460px) skewX(-24deg); }
+      }
+      .sh2 { animation: sheen2 4.2s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .sh2 { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip-s2-dark)">
+    <rect x="0" y="0" width="1200" height="224" fill="#0D0E12"/>
+
+    <!-- Top Act Header -->
+    <rect x="20" y="18" width="7" height="7" fill="#FF2A3C" transform="rotate(45 23.5 21.5)"/>
+    <text x="38" y="26" fill="#FFFFFF" font-size="11" font-weight="800" letter-spacing="2.0" class="mono">ACT 02 // TRACK RECORD</text>
+    <text x="1180" y="26" text-anchor="end" fill="rgba(255,255,255,0.44)" font-size="10.5" font-weight="700" letter-spacing="1.6" class="mono">//// VERIFIED 2-YEAR OUTPUT</text>
+
+    <!-- Card 1: Obsidian + Cyan slash — 500+ SPECS -->
+    <rect x="20" y="48" width="272" height="156" rx="2" fill="#13151D" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+    <rect x="20" y="48" width="272" height="3" fill="#4EF2FF"/>
+    <text x="40" y="78" fill="rgba(255,255,255,0.44)" font-size="10" font-weight="700" letter-spacing="1.6" class="mono">01 // AUTOMATED SPECS</text>
+    <text x="40" y="142" fill="#FFFFFF" font-size="54" font-weight="900" letter-spacing="-1.5" class="mono">500+</text>
+    <text x="40" y="180" fill="rgba(255,255,255,0.76)" font-size="11.5" font-weight="600" letter-spacing="0.8" class="mono">E2E · REST API · CI/CD</text>
+
+    <!-- Card 2: LIQUID HOLOGRAPHIC CHROME FOIL — 2 YRS -->
+    <g clip-path="url(#chrome-card-clip-dark)">
+      <rect x="306" y="48" width="288" height="156" fill="url(#holo-s2-dark)"/>
+      <polygon points="306,48 480,48 400,204 306,204" fill="#FFFFFF" opacity="0.18"/>
+      <rect x="306" y="40" width="84" height="172" fill="url(#sheen-s2-dark)" class="sh2"/>
+    </g>
+    <rect x="306" y="48" width="288" height="156" rx="2" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="328" y="78" fill="#0D0E12" font-size="10" font-weight="800" letter-spacing="1.6" class="mono" opacity="0.72">02 // EXPERIENCE</text>
+    <text x="328" y="142" fill="#0D0E12" font-size="54" font-weight="900" letter-spacing="-1.5" class="mono">2 YRS</text>
+    <text x="328" y="180" fill="#0D0E12" font-size="11.5" font-weight="800" letter-spacing="0.8" class="mono" opacity="0.82">QA &amp; AUTOMATION ENG</text>
+
+    <!-- Card 3: Obsidian + Periwinkle slash — 12+ SUITES -->
+    <rect x="608" y="48" width="272" height="156" rx="2" fill="#13151D" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+    <rect x="608" y="48" width="272" height="3" fill="#7D8CFF"/>
+    <text x="628" y="78" fill="rgba(255,255,255,0.44)" font-size="10" font-weight="700" letter-spacing="1.6" class="mono">03 // QA SUITES</text>
+    <text x="628" y="142" fill="#FFFFFF" font-size="54" font-weight="900" letter-spacing="-1.5" class="mono">12+</text>
+    <text x="628" y="180" fill="rgba(255,255,255,0.76)" font-size="11.5" font-weight="600" letter-spacing="0.8" class="mono">WEB · API · MOBILE</text>
+
+    <!-- Card 4: ELECTRIC CRIMSON CUT — 20+ PLANS & REPORTS -->
+    <rect x="894" y="48" width="286" height="156" rx="2" fill="#FF2A3C"/>
+    <polygon points="1096,48 1180,48 1180,126" fill="#0D0E12" opacity="0.18"/>
+    <text x="916" y="78" fill="#FFFFFF" font-size="10" font-weight="800" letter-spacing="1.6" class="mono" opacity="0.82">04 // ARTIFACTS</text>
+    <text x="916" y="142" fill="#FFFFFF" font-size="54" font-weight="900" letter-spacing="-1.5" class="mono">20+</text>
+    <text x="916" y="180" fill="#FFFFFF" font-size="11.5" font-weight="800" letter-spacing="0.8" class="mono" opacity="0.90">PLANS · REPORTS · SQL</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="223" rx="2" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="318" viewBox="0 0 1200 318" role="img" aria-label="Act 03 QA Tech Arsenal across UI and Mobile, API and Data, Performance, and Core CI/CD.">
+  <defs>
+    <pattern id="dots-s3-dark" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="rgba(255,255,255,0.13)"/>
+    </pattern>
+    <linearGradient id="bar-s3-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4EF2FF"/>
+      <stop offset="40%" stop-color="#7D8CFF"/>
+      <stop offset="72%" stop-color="#BA5CFF"/>
+      <stop offset="100%" stop-color="#FF2A3C"/>
+    </linearGradient>
+    <clipPath id="clip-s3-dark">
+      <rect x="0.5" y="0.5" width="1199" height="317" rx="2"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      @keyframes scanTop {
+        0%, 100% { transform: translateX(0px); }
+        50% { transform: translateX(1140px); }
+      }
+      .top-diamond { animation: scanTop 11s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .top-diamond { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip-s3-dark)">
+    <rect x="0" y="0" width="1200" height="318" fill="#0D0E12"/>
+    <rect x="0" y="0" width="1200" height="318" fill="url(#dots-s3-dark)"/>
+
+    <!-- Top liquid chrome scan bar -->
+    <rect x="0" y="0" width="1200" height="2.5" fill="url(#bar-s3-dark)"/>
+    <g class="top-diamond">
+      <rect x="24" y="-2" width="8" height="8" fill="#FFFFFF" transform="rotate(45 28 2)"/>
+    </g>
+
+    <rect x="20" y="22" width="7" height="7" fill="#FF2A3C" transform="rotate(45 23.5 25.5)"/>
+    <text x="38" y="30" fill="#FFFFFF" font-size="11" font-weight="800" letter-spacing="2.0" class="mono">ACT 03 // QA ARSENAL</text>
+    <text x="1180" y="30" text-anchor="end" fill="rgba(255,255,255,0.44)" font-size="10.5" font-weight="700" letter-spacing="1.6" class="mono">//// FULL-PYRAMID TEST STACK</text>
+
+    
+    <rect x="20" y="58" width="278" height="240" rx="2" fill="#13151D" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+    <rect x="20" y="58" width="278" height="2.5" fill="#4EF2FF"/>
+    <text x="38" y="86" fill="#4EF2FF" font-size="10.5" font-weight="800" letter-spacing="1.6" class="mono">//// 01</text>
+    <text x="280" y="86" text-anchor="end" fill="#FFFFFF" font-size="11.5" font-weight="800" letter-spacing="1.6" class="mono">UI &amp; MOBILE</text>
+    <line x1="38" y1="100" x2="280" y2="100" stroke="rgba(255,255,255,0.10)" stroke-width="1"/>
+    <rect x="38" y="123" width="6" height="6" fill="#4EF2FF" transform="rotate(45 41 126)"/><text x="54" y="130" fill="#FFFFFF" font-size="13.5" font-weight="700" class="sans">Selenium 4</text><text x="280" y="130" text-anchor="end" fill="rgba(255,255,255,0.44)" font-size="10.5" class="mono">POM · ThreadLocal</text><line x1="38" y1="150" x2="280" y2="150" stroke="rgba(255,255,255,0.10)" stroke-width="1"/><rect x="38" y="167" width="6" height="6" fill="#4EF2FF" transform="rotate(45 41 170)"/><text x="54" y="174" fill="#FFFFFF" font-size="13.5" font-weight="700" class="sans">Cypress</text><text x="280" y="174" text-anchor="end" fill="rgba(255,255,255,0.44)" font-size="10.5" class="mono">Fast E2E specs</text><line x1="38" y1="194" x2="280" y2="194" stroke="rgba(255,255,255,0.10)" stroke-width="1"/><rect x="38" y="211" width="6" height="6" fill="#4EF2FF" transform="rotate(45 41 214)"/><text x="54" y="218" fill="#FFFFFF" font-size="13.5" font-weight="700" class="sans">Appium</text><text x="280" y="218" text-anchor="end" fill="rgba(255,255,255,0.44)" font-size="10.5" class="mono">Mobile automation</text><line x1="38" y1="238" x2="280" y2="238" stroke="rgba(255,255,255,0.10)" stroke-width="1"/><rect x="38" y="255" width="6" height="6" fill="#4EF2FF" transform="rotate(45 41 258)"/><text x="54" y="262" fill="#FFFFFF" font-size="13.5" font-weight="700" class="sans">BrowserStack</text><text x="280" y="262" text-anchor="end" fill="rgba(255,255,255,0.44)" font-size="10.5" class="mono">Cross-browser grid</text>
+    <rect x="314" y="58" width="278" height="240" rx="2" fill="#13151D" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+    <rect x="314" y="58" width="278" height="2.5" fill="#7D8CFF"/>
+    <text x="332" y="86" fill="#7D8CFF" font-size="10.5" font-weight="800" letter-spacing="1.6" class="mono">//// 02</text>
+    <text x="574" y="86" text-anchor="end" fill="#FFFFFF" font-size="11.5" font-weight="800" letter-spacing="1.6" class="mono">API &amp; DATA</text>
+    <line x1="332" y1="100" x2="574" y2="100" stroke="rgba(255,255,255,0.10)" stroke-width="1"/>
+    <rect x="332" y="123" width="6" height="6" fill="#7D8CFF" transform="rotate(45 335 126)"/><text x="348" y="130" fill="#FFFFFF" font-size="13.5" font-weight="700" class="sans">RestAssured 5</text><text x="574" y="130" text-anchor="end" fill="rgba(255,255,255,0.44)" font-size="10.5" class="mono">Contract &amp; auth</text><line x1="332" y1="150" x2="574" y2="150" stroke="rgba(255,255,255,0.10)" stroke-width="1"/><rect x="332" y="167" width="6" height="6" fill="#7D8CFF" transform="rotate(45 335 170)"/><text x="348" y="174" fill="#FFFFFF" font-size="13.5" font-weight="700" class="sans">Postman</text><text x="574" y="174" text-anchor="end" fill="rgba(255,255,255,0.44)" font-size="10.5" class="mono">Collections &amp; envs</text><line x1="332" y1="194" x2="574" y2="194" stroke="rgba(255,255,255,0.10)" stroke-width="1"/><rect x="332" y="211" width="6" height="6" fill="#7D8CFF" transform="rotate(45 335 214)"/><text x="348" y="218" fill="#FFFFFF" font-size="13.5" font-weight="700" class="sans">Jackson</text><text x="574" y="218" text-anchor="end" fill="rgba(255,255,255,0.44)" font-size="10.5" class="mono">JSON schema checks</text><line x1="332" y1="238" x2="574" y2="238" stroke="rgba(255,255,255,0.10)" stroke-width="1"/><rect x="332" y="255" width="6" height="6" fill="#7D8CFF" transform="rotate(45 335 258)"/><text x="348" y="262" fill="#FFFFFF" font-size="13.5" font-weight="700" class="sans">SQL / Sakila</text><text x="574" y="262" text-anchor="end" fill="rgba(255,255,255,0.44)" font-size="10.5" class="mono">DB state validation</text>
+    <rect x="608" y="58" width="278" height="240" rx="2" fill="#13151D" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+    <rect x="608" y="58" width="278" height="2.5" fill="#BA5CFF"/>
+    <text x="626" y="86" fill="#BA5CFF" font-size="10.5" font-weight="800" letter-spacing="1.6" class="mono">//// 03</text>
+    <text x="868" y="86" text-anchor="end" fill="#FFFFFF" font-size="11.5" font-weight="800" letter-spacing="1.6" class="mono">PERFORMANCE</text>
+    <line x1="626" y1="100" x2="868" y2="100" stroke="rgba(255,255,255,0.10)" stroke-width="1"/>
+    <rect x="626" y="123" width="6" height="6" fill="#BA5CFF" transform="rotate(45 629 126)"/><text x="642" y="130" fill="#FFFFFF" font-size="13.5" font-weight="700" class="sans">Apache JMeter</text><text x="868" y="130" text-anchor="end" fill="rgba(255,255,255,0.44)" font-size="10.5" class="mono">Load &amp; stress plans</text><line x1="626" y1="150" x2="868" y2="150" stroke="rgba(255,255,255,0.10)" stroke-width="1"/><rect x="626" y="167" width="6" height="6" fill="#BA5CFF" transform="rotate(45 629 170)"/><text x="642" y="174" fill="#FFFFFF" font-size="13.5" font-weight="700" class="sans">k6</text><text x="868" y="174" text-anchor="end" fill="rgba(255,255,255,0.44)" font-size="10.5" class="mono">Scripted perf gates</text><line x1="626" y1="194" x2="868" y2="194" stroke="rgba(255,255,255,0.10)" stroke-width="1"/><rect x="626" y="211" width="6" height="6" fill="#BA5CFF" transform="rotate(45 629 214)"/><text x="642" y="218" fill="#FFFFFF" font-size="13.5" font-weight="700" class="sans">Bottlenecks</text><text x="868" y="218" text-anchor="end" fill="rgba(255,255,255,0.44)" font-size="10.5" class="mono">Latency &amp; throughput</text><line x1="626" y1="238" x2="868" y2="238" stroke="rgba(255,255,255,0.10)" stroke-width="1"/><rect x="626" y="255" width="6" height="6" fill="#BA5CFF" transform="rotate(45 629 258)"/><text x="642" y="262" fill="#FFFFFF" font-size="13.5" font-weight="700" class="sans">Shift-Left</text><text x="868" y="262" text-anchor="end" fill="rgba(255,255,255,0.44)" font-size="10.5" class="mono">Early defect triage</text>
+    <rect x="902" y="58" width="278" height="240" rx="2" fill="#13151D" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+    <rect x="902" y="58" width="278" height="2.5" fill="#FF2A3C"/>
+    <text x="920" y="86" fill="#FF2A3C" font-size="10.5" font-weight="800" letter-spacing="1.6" class="mono">//// 04</text>
+    <text x="1162" y="86" text-anchor="end" fill="#FFFFFF" font-size="11.5" font-weight="800" letter-spacing="1.6" class="mono">CORE &amp; CI/CD</text>
+    <line x1="920" y1="100" x2="1162" y2="100" stroke="rgba(255,255,255,0.10)" stroke-width="1"/>
+    <rect x="920" y="123" width="6" height="6" fill="#FF2A3C" transform="rotate(45 923 126)"/><text x="936" y="130" fill="#FFFFFF" font-size="13.5" font-weight="700" class="sans">Java 17</text><text x="1162" y="130" text-anchor="end" fill="rgba(255,255,255,0.44)" font-size="10.5" class="mono">Primary test stack</text><line x1="920" y1="150" x2="1162" y2="150" stroke="rgba(255,255,255,0.10)" stroke-width="1"/><rect x="920" y="167" width="6" height="6" fill="#FF2A3C" transform="rotate(45 923 170)"/><text x="936" y="174" fill="#FFFFFF" font-size="13.5" font-weight="700" class="sans">Python</text><text x="1162" y="174" text-anchor="end" fill="rgba(255,255,255,0.44)" font-size="10.5" class="mono">Scripting &amp; tooling</text><line x1="920" y1="194" x2="1162" y2="194" stroke="rgba(255,255,255,0.10)" stroke-width="1"/><rect x="920" y="211" width="6" height="6" fill="#FF2A3C" transform="rotate(45 923 214)"/><text x="936" y="218" fill="#FFFFFF" font-size="13.5" font-weight="700" class="sans">TestNG · Maven</text><text x="1162" y="218" text-anchor="end" fill="rgba(255,255,255,0.44)" font-size="10.5" class="mono">Parallel suites</text><line x1="920" y1="238" x2="1162" y2="238" stroke="rgba(255,255,255,0.10)" stroke-width="1"/><rect x="920" y="255" width="6" height="6" fill="#FF2A3C" transform="rotate(45 923 258)"/><text x="936" y="262" fill="#FFFFFF" font-size="13.5" font-weight="700" class="sans">Allure 2 · CI</text><text x="1162" y="262" text-anchor="end" fill="rgba(255,255,255,0.44)" font-size="10.5" class="mono">Reports &amp; Actions</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="317" rx="2" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+</svg>
